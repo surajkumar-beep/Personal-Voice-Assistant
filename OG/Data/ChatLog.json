@@ -1,0 +1,58 @@
+[
+    {
+        "role": "user",
+        "content": "hi"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, how can I assist you today?"
+    },
+    {
+        "role": "user",
+        "content": "tell about ur self"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm OG, an advanced AI chatbot designed to provide accurate and up-to-date information on a wide range of topics. I can understand and respond to various questions and engage in conversations."
+    },
+    {
+        "role": "user",
+        "content": "tell about delhi"
+    },
+    {
+        "role": "assistant",
+        "content": "Delhi is the capital city of India, known for its rich history, cultural heritage, and modern infrastructure. It is a bustling metropolis with a population of over 29 million people, featuring iconic landmarks like the Red Fort, Qutub Minar, and India Gate. Delhi is also a hub for politics, economy, and education, with a diverse range of cuisines, markets, and entertainment options."
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, how can I help you?"
+    },
+    {
+        "role": "user",
+        "content": "What is the weather of tripura?"
+    },
+    {
+        "role": "system",
+        "content": "[WEATHER_DATA]\nHere is real-time weather data:\nCity: Tripura\nTemperature: 13.7\u00b0C\nCondition: broken clouds."
+    },
+    {
+        "role": "assistant",
+        "content": "Today's Information:\nDay: Tuesday\nDate: 09 December 2025\nTime: 23:52:23\n"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the real-time weather data, the current weather in Tripura is: \nTemperature: 13.7\u00b0C \nCondition: broken clouds."
+    },
+    {
+        "role": "user",
+        "content": "Bolega to yahan dikhaega."
+    },
+    {
+        "role": "assistant",
+        "content": "The current weather in Tripura is 13.7\u00b0C with broken clouds."
+    }
+]
